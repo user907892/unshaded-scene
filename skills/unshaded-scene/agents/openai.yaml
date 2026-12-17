@@ -1,0 +1,6 @@
+interface:
+  display_name: "Unshaded Scene Pass"
+  short_description: "Check scene length and sharpen dialogue locally"
+  default_prompt: "Use $unshaded-scene to check this scene and propose one tighter rewrite."
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,35 @@
+{
+  "tools": [
+    {
+      "name": "unshaded_scene_check",
+      "description": "Measure an English fiction excerpt locally. Counts words excluding Name: tags, locates repeated three-word openings and builds a trim brief. No model call or file access.",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "scene"
+        ],
+        "properties": {
+          "scene": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 12000
+          },
+          "cut": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 75,
+            "default": 25,
+            "description": "Percentage to cut"
+          }
+        }
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    }
+  ]
+}
